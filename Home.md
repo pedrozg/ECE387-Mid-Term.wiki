@@ -17,7 +17,7 @@ Arduino Mega*1
     I overestimate the complexity of Microphone sensor in the beginning. It won't take much time to make the sensor function.  So the real problem I'm facing is how can the microphone sensor applied to our life and solving the problem?Sound level meter ? That seems not gonna solve any problem, so I decided to build a object playing audio when it detect the sound, like the Alarm system. I don't have SD card and SD card reader, So I use flash memory to store the audio. 
 
 
-** Basic function of the sensor **
+**Basic function of the sensor**
 
        When sensor detect any sound beyond certain level, the light will turn on.
 
