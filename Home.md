@@ -21,7 +21,7 @@ Arduino Mega*1
 
        When sensor detect any sound beyond certain level, the light will turn on.
 
-** Additional Function**
+ **Additional Function**
        When the sound is detected, continuously play a short audio.
 
 ** How does it work?**
