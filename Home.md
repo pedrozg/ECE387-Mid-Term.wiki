@@ -29,9 +29,13 @@ Arduino Mega*1
 
 **Total cost?**
        Arduino Mega about $32
+
        LED/Wire/Transistor 2n2222（miscellaneous） about $5
+
        speaker $5
+
        sound sensor  $10
+
 
       _ Total 2_
 
