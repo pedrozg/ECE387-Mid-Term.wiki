@@ -38,7 +38,7 @@ Arduino Mega*1
        sound sensor  $10
 
 
-      _ Total 2_
+      _Total 52_
 
 **Library Used**
 
