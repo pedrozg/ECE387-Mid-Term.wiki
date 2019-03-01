@@ -28,12 +28,10 @@ Arduino Mega*1
        The basic part need no more explanation. About the audio part, I don't have any SD card reader and SD card , so I decided to store those audio on the Arduino. I encode a .mp3 file into many signal and store then in a array, and "play" those signal through Arduino and output to speaker.
 
 **Total cost?**
+
        Arduino Mega about $32
-
        LED/Wire/Transistor 2n2222（miscellaneous） about $5
-
        speaker $5
-
        sound sensor  $10
 
 
